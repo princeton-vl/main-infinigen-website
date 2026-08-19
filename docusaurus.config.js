@@ -187,7 +187,7 @@ const config = {
             // "aria-label": "Twitter page",
           },
           {
-            to: "https://github.com/princeton-vl/infinigen/blob/main/docs/source/PreGeneratedData.md",
+            to: "https://huggingface.co/infinigen",
             label: "Data Download",
             position: "left",
             //className: "documentation-coming-soon",
